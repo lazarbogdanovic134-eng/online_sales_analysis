@@ -1,0 +1,7 @@
+# Ignore config files with API keys
+config.json
+
+# Ignore screenshots
+*.png
+*.jpg
+*.jpeg
