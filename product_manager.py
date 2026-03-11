@@ -16,3 +16,7 @@ class ProductManager:
 
     def remove_product(self, product_name):
         self.products = [p for p in self.products if p.name != product_name]
+
+
+def remove_product(self, product_name):
+    self.products = [p for p in self.products if p.name != product_name]
